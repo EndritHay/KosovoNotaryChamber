@@ -1,0 +1,43 @@
+:root {
+  --notary-primary-color: #FFA500;
+  --notary-secondary-color: #000040;
+}
+.mkp-pro-icon {
+  color: var(--notary-primary-color);
+}
+.mkp-pro-icon::after {
+  content: 'notary';
+  position: absolute;
+  top: 4px;
+  right: 8px;
+  font-size: 12px;
+  color: var(--notary-primary-color);
+}
+div#elementor-panel-categories {
+  display: flex;
+  flex-direction: column;
+}
+.elementor-panel-category {
+  order: 9;
+}
+div#elementor-panel-category-favorites {
+  order: 1;
+}
+div#elementor-panel-category-layout {
+  order: 2;
+}
+div#elementor-panel-category-basic {
+  order: 3;
+}
+div#elementor-panel-category-general {
+  order: 4;
+}
+div#elementor-panel-category-mkp-pro {
+  order: 5;
+}
+div#elementor-panel-category-wordpress {
+  order: 6;
+}
+div#elementor-panel-category-link-in-bio {
+  order: 6;
+}
